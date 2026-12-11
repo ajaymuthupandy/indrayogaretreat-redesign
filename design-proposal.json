@@ -1,0 +1,13 @@
+{
+  "site": "indrayogaretreat",
+  "industry": "retreat",
+  "style": { "primary": "#97 Biophilic Design", "supporting": ["#16 3D / Spatial UI"], "layout": ["#64 Full-Bleed Image Design"], "interaction": ["#72 Scroll-Triggered Animation Design"] },
+  "fonts": ["Inter"],
+  "palette": ["#1b4332", "#52b788"],
+  "hero": "full-bleed draggable before/after wipe between aerial jungle villa and open-air yoga pavilion, crescent-shaped handle from the logo, title bottom-left",
+  "sections": ["before/after wipe hero", "3D tilt room trio with slip-in photos", "hover activity list swapping a slipping photo", "forest bento of reasons", "founder 3D photo deck", "3D cylinder gallery ring with drag", "contact split with map"],
+  "motifs": ["crescent moon arc from the logo", "tree-of-life root lines"],
+  "components": ["BeforeAfterHero", "TiltRooms", "ActivitySlip", "FounderDeck", "GalleryRing"],
+  "header": "sticky solid forest, logo left, menu right",
+  "footer": "single compact band on deep forest"
+}

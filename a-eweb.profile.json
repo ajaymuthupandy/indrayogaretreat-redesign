@@ -1,0 +1,67 @@
+{
+  "site": "indrayogaretreat",
+  "originalUrl": "https://indrayogaretreat.com/",
+  "originalDomain": "indrayogaretreat.com",
+  "siteType": "single-page",
+  "industry": "retreat",
+  "autoDeploy": false,
+  "homePageLocked": false,
+  "fonts": {
+    "logoFont": "Inter",
+    "allowed": [
+      "Inter"
+    ],
+    "maxFamilies": 1
+  },
+  "colours": {
+    "brand": [
+      "#1b4332",
+      "#52b788"
+    ],
+    "maxBrandColours": 2
+  },
+  "header": {
+    "behaviour": "sticky",
+    "navMinPx": 16
+  },
+  "layout": {
+    "maxSideMarginPx": 64,
+    "maxSectionPaddingPx": 96,
+    "maxFooterVh": 0.4,
+    "footerFitsWithLastSection": true,
+    "sectionsFitOneScreen": "single-page",
+    "exemptSelectors": []
+  },
+  "content": {
+    "copy": "short",
+    "allowEyebrows": false,
+    "allowNumberLabels": false
+  },
+  "motion": {
+    "scrollAnimations": "rich",
+    "allowPinnedSections": false,
+    "allowCursorEffects": false,
+    "heroVideoControls": false
+  },
+  "images": {
+    "allowGeneratedImages": false
+  },
+  "design": {
+    "primary": "#97 Biophilic Design",
+    "supporting": [
+      "#16 3D / Spatial UI"
+    ],
+    "layout": [
+      "#64 Full-Bleed Image Design"
+    ],
+    "interaction": [
+      "#72 Scroll-Triggered Animation Design"
+    ]
+  },
+  "notes": [
+    "Logo is icon-only (tree + crescent), no wordmark; original site font Inter used site-wide.",
+    "User asked for before/after hero + image slip effects, 3D interactivity.",
+    "2026-12-11: user asked for HD hero images from the internet; hero uses Jatiluwih (Tabanan) photos by Jorge Franganillo, CC BY 2.0 (Wikimedia Commons), credited in footer.",
+    "2026-12-11: Activities redesigned as expanding photo panels; Why Stay as photo + 2x3 reasons list (user rejected list+image and bento)."
+  ]
+}
